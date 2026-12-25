@@ -1,18 +1,47 @@
-const fruits = [{name: 'apple', color:'red',calories: 95},
-                {name: 'orange', color: 'orange', calories: 45},
-                {name: 'banana', color: 'yellow', calories: 105},
-                {name: 'coconut', color: 'yellow', calories: 159},
-                {name: 'pineapple', color: 'red', calories: 95}
-]
+let names = ['Rinnah','Nicole','Senam','Jude','Collins']
 
-console.log(fruits.length)
-console.log("Hello world")
-let counter = 0;
-/*while (counter < 3){
-    console.log("Hello world")
-    counter++
+function display(element){
+    console.log(element)
 }
-*/
+
+function uppercase(element){
+    return element.toUpperCase()
+}
+
+function lowercase(element){
+    return element.toLowerCase()
+}
+
+function capitalize(element){
+    return element.charAt[0].toUpperCase
+}
+
+console.log('These are the normal way the names are stored')
+names.forEach(display)
+
+let small_names = names.map(lowercase)
+console.log('_______________________________________________')
+console.log('_______________________________________________')
+console.log("These are the small letters")
+console.log('________________________________________________')
+small_names.forEach(display)
+
+let big_names = names.map(uppercase)
+
+console.log('________________________________________________'
+)
+console.log('_________________________________________________')
+console.log("These are the capital letters")
+console.log("____________________________________________________")
+big_names.forEach(display)
+
+
+
+
+
+
+
+
 
 
 
