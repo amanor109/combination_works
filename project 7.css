@@ -65,3 +65,36 @@ h3{
     border: 1px green dashed;
     margin:2rem 2rem
 }
+
+@media (max-width: 600px){
+    .plane_workshop{
+        box-sizing: border-box;
+        width: calc(100% - 2rem);
+        margin: 1rem auto;
+        padding: 0.75rem;
+    }
+
+    .plane_options_area{
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .circle,.rectangle,.triangle{
+        box-sizing: border-box;
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+        padding: 0.75rem;
+    }
+
+    .radius_div,.length_div,.width_div,.base_div,.height_div{
+        margin: 1rem 0;
+    }
+
+    .plane_workshop input{
+        box-sizing: border-box;
+        width: 100%;
+        max-width: 100%;
+    }
+}
