@@ -1,20 +1,67 @@
 
-
-body{
-    min-height: 100vh;
-    margin: 0;
-    padding: 24px 16px;
-    overflow-x: hidden;
+input{
+    border:0.1rem solid black ;
+    padding:0.3rem ;
+    text-align: center;
+    color: blue;
+    border-radius:2rem;
 }
-
+input:focus{
+    background-color:  rgb(231, 231, 231);
+    
+    
+}
+h3{
+    text-decoration: underline;
+}
 #home_btn{
     cursor:pointer;
-    padding: 1% 1.5%;
+    padding: 0.6rem 0.6rem;
     color: white;
     background-color: blue;
     border: none;
     font-size: 1rem;
-    font-family: 'Courier New', Courier, monospace;
+    
     border-radius:20%;
     
+}
+#home_btn:hover{
+    background-color: darkblue;
+}
+
+.plane_workshop{
+    border: 4px blue solid;
+    background-color: black;
+    color: white;
+    text-align: center;
+    margin:5rem;
+    
+
+}
+.plane_heading{
+    color:blueviolet;
+    font-weight: bolder;
+    text-decoration: underline;
+    
+
+}
+.circle{
+    display: inline-block;
+    border:1px red dashed;
+    margin:2rem 2rem
+}
+.radius_div,.length_div,.width_div,.base_div,.height_div{
+    margin:1rem 2rem
+}
+.rectangle{
+    display: inline-block;
+    border: 1px gold dashed;
+    margin: 2rem 2rem;
+
+}
+
+.triangle{
+    display: inline-block;
+    border: 1px green dashed;
+    margin:2rem 2rem
 }
