@@ -7,52 +7,59 @@
     <link rel="stylesheet" href="project 7.css">
 </head>
 <body>
-    <label for="fullname">What is your full name :</label>
-    <input type="text" id="fullname" placeholder="Full name">
-    <br>
-    <br>
+    <div class="employed_workspace">
+        <div class="name_space">
+            <label for="fullname">What is your full name :</label>
+            <input type="text" id="fullname" placeholder="Full name">
+        </div>
+        <div class="age_space">
+            <label for="age">What is your age:</label>
+            <input type="number" id="age" placeholder="age">
+        </div>
+        <div class="employed_space">
+            <label for="employed">Are you employed?:</label>
+            <select id="employed">
+                <option value="yes">Yes</option>
+                <option value="no">No</option>
+            </select>
+        </div>
 
-    <label for="age">What is your age:</label>
-    <input type="number" id="age" placeholder="age">
-    <br>
-    <br>
-    <label for="employed">Are you employed?:</label>
-    <select id="employed">
-        <option value="yes">Yes</option>
-        <option value="no">No</option>
-    </select>
-    <br>
-    <br>
+        <button id="submit">Submit</button>
+        <br><br>
+        
+        <h2 id="display"></h2>
+    </div>
+    <div class="car_maker">
+        <div class="welcome_message">
+            <h1>Welcome to the Car Maker</h1>
+        </div>
+        <div class="user_name">
+            <label for="user">What is your user name:</label>
+            <input type="text" id="user" placeholder="Kofi">
+        </div>
+        <div class="car_make">
+            <label for="make">What is the make of your car:</label>
+            <input type="text" id="make" placeholder="Toyota">
+        </div>
+        <div class="car_model">
+            <label for="model">What is the model of your car:</label>
+            <input type="text" id="model" placeholder="Mustange">
+        </div>
+        <div class="car_color">
+            <label for="color">What color is your car:</label>
+            <input type="text" id="color" placeholder="red">
+        </div>
+        <div class="car_year">
+            <label for="year">What year was your car made</label>
+            <input type="number" id="year" placeholder="2003">
+        </div>
+        
+        <button id="create">Create</button>
 
-    <button id="submit">Submit</button>
-    <br><br>
-    
-    <h2 id="display"></h2>
-    <br>
-    <br>
-    <br>
-    <h1>Welcome to the Car Maker</h1>
-    <label for="user">What is your user name:</label>
-    <input type="text" id="user" placeholder="Kofi">
-    <br><br>
-    <label for="make">What is the make of your car:</label>
-    <input type="text" id="make" placeholder="Toyota">
-    <br><br>
-    <label for="model">What is the model of your car:</label>
-    <input type="text" id="model" placeholder="Mustange">
-    <br><br>
-    <label for="year">What year was your car made</label>
-    <input type="number" id="year" placeholder="2003">
-    <br><br>
-    <label for="color">What color is your car</label>
-    <input type="text" placeholder="red" id="color">
-    <br><br><br>
-    <button id="create">Create</button>
+        <h2 id="greetings"></h2>
 
-    <h2 id="greetings"></h2>
-
-    <h3 id = "car_maker_display">Your car properties are:</h3>
-
+        <h4 id = "car_maker_display">Your car properties are:</h4>
+    </div>
 
 
 
@@ -78,11 +85,13 @@
                     <label for="radius">Radius: </label>
                     <input type="number" id='radius' placeholder="3 units">
                 </div>
-                <button>
+                <button id="circle_calculate">
                     Calculate
                 </button>
 
-
+                <h4 id="circle_display">
+                    Results:
+                </h4>
             </div>
             <div class="rectangle">
                 <h3>
@@ -97,7 +106,7 @@
                     <label for="width">Width</label>
                     <input type="number" id="width" placeholder="5 units">
                 </div>
-                <button>
+                <button id="rectangle_calculate">
                     Calculate
                 </button>
 
@@ -115,7 +124,7 @@
                     <label for="height">Height</label>
                     <input type="number" id="height" placeholder="7 units">
                 </div>
-                <button>
+                <button id="triangle_calculate">
                     Calculate
                 </button>
             </div>
