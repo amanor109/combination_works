@@ -7,9 +7,13 @@ input{
     border-radius:.6rem;
 }
 button{
-    box-shadow: 0.5rem 0.5rem 1rem 0.1rem  blue ;
+    box-shadow: 0rem 0.5rem 0rem 0rem  white ;
     padding: 0.4rem 0.6rem;
     transition: all ease 0.2s;
+    cursor:pointer;
+    border-radius:.3rem;
+    border:none;
+
 }
 button:hover{
     background-color: rgb(1, 1, 150);
@@ -35,13 +39,13 @@ h3{
     border-radius:20%;
     
 }
-button{
-    cursor:pointer;
-    
+label{
+    font-weight: bolder;
 }
 
 button:active{
-    translate: .1rem .1rem ;
+    box-shadow: none;
+    translate: 0rem .5rem ;
 }
 
 .employed_workspace,.car_maker{
@@ -69,15 +73,19 @@ employed_workspace input{
     margin: 0.5rem 0;
 }
 #submit{
-    box-shadow: 0.5rem 0.5rem 1rem 0.1rem  rgb(126, 113, 113) ;
+    box-shadow: 0rem 0.5rem  white ;
     padding: 0.4rem 0.6rem;
     color: blue;
     background-color: white;
     border: none;
     font-size: 1rem;
     border-radius:10%;
-    transition: all .51s;
+    transition: all .2s;
     
+}
+#submit:active{
+    box-shadow: none;
+    translate: 0rem 0.5rem
 }
 #submit:hover{
     background-color: rgb(1, 1, 150);
@@ -114,7 +122,7 @@ employed_workspace input{
 }
 #circle_calculate,#triangle_calculate,#rectangle_calculate{
     margin:2rem;
-    box-shadow: 0.25rem 0.25rem 0.5rem 0.04rem white;
+   
 }
 .rectangle{
     display: inline-block;

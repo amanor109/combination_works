@@ -167,3 +167,62 @@ horse.movement()
 man.movement()
 
 
+const circle_calculate = document.getElementById('circle_calculate')
+circle_calculate.onclick = function(){
+    given_radius = document.getElementById('radius').value
+    circle_display = document.getElementById('circle_display_')
+    circle_display_radius = document.getElementById('circle_display_radius')
+    circle_display_area = document.getElementById('circle_display_area')
+    circle_display_circumference = document.getElementById('circle_display_circumference')
+    class Circle{
+        constructor (radius){
+            this.radius = radius 
+        }
+
+        Area (){
+            return (Math.PI * Math.pow(this.radius,2)).toFixed(2)
+        }
+        Circumference(){
+            return (2 * Math.PI * this.radius).toFixed(2)
+        }
+    }
+    circle1 = new Circle(given_radius)
+
+    circle_display.textContent = `Results`
+    circle_display_radius.textContent = `Radius: ${circle1.radius} units`
+    circle_display_area.textContent =   `Area: ${circle1.Area()} units`
+    circle_display_circumference.textContent = `Circumference: ${circle1.Circumference()} units`
+}
+
+const rectangle_calculate = document.getElementById('rectangle_calculate')
+rectangle_calculate.onclick= function(){
+    rectangle_display = document.getElementById('rectangle_display_')
+    rectangle_display_length = document.getElementById('rectangle_display_length')
+    rectangle_display_width = document.getElementById('rectangle_display_width')
+    rectangle_display_area = document.getElementById('rectangle_display_area')
+    rectangle_display_perimeter = document.getElementById('rectangle_display_perimeter')
+
+    rectangle_length = document.getElementById('length').value
+    rectangle_width = document.getElementById('width').value
+
+    
+    
+    class Rectangle{
+        constructor(l,w){
+            this.l = l,
+            this.w = w
+        }
+        Area(){
+            return (this.l * this.w).toFixed(2)
+        }
+        Perimeter(){
+            return (2*this.l + 2*this.w).toFixed(2)
+        }
+    }
+    
+    rectangle1 = new Rectangle(rectangle_length,rectangle_width)
+    rectangle_display_length.textContent =`Length: ${rectangle_length} units`
+    rectangle_display_width.textContent = `Width: ${rectangle_width} units`
+    rectangle_display_area.textContent = `Area: ${rectangle1.Area()} units`
+    rectangle_display_perimeter.textContent=`Perimenter: ${rectangle1.Perimeter()} units `
+}
